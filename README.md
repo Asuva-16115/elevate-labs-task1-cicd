@@ -148,6 +148,26 @@ docker pull asuvathaman/elevate-labs-task1:latest
 
 https://github.com/Asuva-16115/elevate-labs-task1-cicd
 
+## Project Screenshots
+
+### 1. GitHub Actions – Successful Pipeline
+![GitHub Actions Success](Screenshots/01-GitHub-Actions-Success.png)
+
+### 2. CI/CD Pipeline Execution Steps
+![CI/CD Pipeline Steps](Screenshots/02-CICD-Pipeline-Steps.png)
+
+### 3. DockerHub Repository
+![DockerHub Repository](Screenshots/03-DockerHub-Repository.png)
+
+### 4. Published Docker Image – Latest Tag
+![DockerHub Latest Tag](Screenshots/04-DockerHub-Latest-Tag.png)
+
+### 5. Docker Container Running
+![Docker Container Running](Screenshots/05-Docker-Container-Running.png)
+
+### 6. Application Running
+![Application Running](Screenshots/06-Application-Running.png)
+
 ## Project Outcome
 
 Successfully implemented an automated CI/CD pipeline that integrates GitHub Actions with Docker and DockerHub.
