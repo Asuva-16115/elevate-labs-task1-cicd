@@ -151,22 +151,22 @@ https://github.com/Asuva-16115/elevate-labs-task1-cicd
 ## Project Screenshots
 
 ### 1. GitHub Actions – Successful Pipeline
-![GitHub Actions Success](Screenshots/01-GitHub-Actions-Success.png)
+![GitHub Actions Success](screenshots/01-GitHub-Actions-Success.png)
 
 ### 2. CI/CD Pipeline Execution Steps
-![CI/CD Pipeline Steps](Screenshots/02-CICD-Pipeline-Steps.png)
+![CI/CD Pipeline Steps](screenshots/02-CICD-Pipeline-Steps.png)
 
 ### 3. DockerHub Repository
-![DockerHub Repository](Screenshots/03-DockerHub-Repository.png)
+![DockerHub Repository](screenshots/03-DockerHub-Repository.png)
 
 ### 4. Published Docker Image – Latest Tag
-![DockerHub Latest Tag](Screenshots/04-DockerHub-Latest-Tag.png)
+![DockerHub Latest Tag](screenshots/04-DockerHub-Latest-Tag.png)
 
 ### 5. Docker Container Running
-![Docker Container Running](Screenshots/05-Docker-Container-Running.png)
+![Docker Container Running](screenshots/05-Docker-Container-Running.png)
 
 ### 6. Application Running
-![Application Running](Screenshots/06-Application-Running.png)
+![Application Running](screenshots/06-Application-Running.png)
 
 ## Project Outcome
 
